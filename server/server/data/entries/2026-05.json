@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "month": "2026-05",
+  "days": {
+    "2026-05-03": {
+      "date": "2026-05-03",
+      "updatedAt": "2026-05-16T10:49:07.209Z",
+      "entries": [
+        {
+          "goalId": "goal-rp-german",
+          "score": 1,
+          "comment": ""
+        },
+        {
+          "goalId": "goal-house",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "goal-car-dl",
+          "score": 2,
+          "comment": ""
+        },
+        {
+          "goalId": "goal-tabme-5k-m",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "goal-use-dcd-by-10ppl",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "magichka",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "health-sport",
+          "score": 1,
+          "comment": ""
+        },
+        {
+          "goalId": "family-wife",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "family-maks",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "family-maiia",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "wealth-stocks",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "network",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "homyak",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "effort-at-work",
+          "score": 0,
+          "comment": ""
+        }
+      ]
+    },
+    "2026-05-04": {
+      "date": "2026-05-04",
+      "updatedAt": "2026-05-16T10:49:27.429Z",
+      "entries": [
+        {
+          "goalId": "goal-rp-german",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "goal-house",
+          "score": 1,
+          "comment": "s dadf das fasdf asd"
+        },
+        {
+          "goalId": "goal-car-dl",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "goal-tabme-5k-m",
+          "score": 1,
+          "comment": "f sdaf asd"
+        },
+        {
+          "goalId": "goal-use-dcd-by-10ppl",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "magichka",
+          "score": 1,
+          "comment": ""
+        },
+        {
+          "goalId": "health-sport",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "family-wife",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "family-maks",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "family-maiia",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "wealth-stocks",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "network",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "homyak",
+          "score": 0,
+          "comment": ""
+        },
+        {
+          "goalId": "effort-at-work",
+          "score": 0,
+          "comment": ""
+        }
+      ]
+    }
+  }
+}

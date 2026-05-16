@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "goals": [
+    {
+      "id": "goal-rp-german",
+      "title": "Goal: RP + German",
+      "completed": false,
+      "order": 10,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "goal-house",
+      "title": "Goal: House",
+      "completed": false,
+      "order": 20,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "goal-car-dl",
+      "title": "Goal: Car + DL",
+      "completed": false,
+      "order": 30,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "goal-tabme-5k-m",
+      "title": "Goal: Tabme 5k$/M",
+      "completed": false,
+      "order": 40,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "goal-use-dcd-by-10ppl",
+      "title": "Goal: Use DCD by 10ppl",
+      "completed": false,
+      "order": 50,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "magichka",
+      "title": "Magichka",
+      "completed": false,
+      "order": 60,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "health-sport",
+      "title": "health & sport",
+      "completed": false,
+      "order": 70,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "family-wife",
+      "title": "family::wife",
+      "completed": false,
+      "order": 80,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "family-maks",
+      "title": "family::maks",
+      "completed": false,
+      "order": 90,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "family-maiia",
+      "title": "family::maiia",
+      "completed": false,
+      "order": 100,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "wealth-stocks",
+      "title": "wealth (stocks)",
+      "completed": false,
+      "order": 110,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "network",
+      "title": "network",
+      "completed": false,
+      "order": 120,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "homyak",
+      "title": "homyak",
+      "completed": false,
+      "order": 130,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    },
+    {
+      "id": "effort-at-work",
+      "title": "effort at work",
+      "completed": false,
+      "order": 140,
+      "createdAt": "2026-05-16T10:45:21.107Z",
+      "updatedAt": "2026-05-16T10:45:21.107Z"
+    }
+  ]
+}
